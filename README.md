@@ -16,9 +16,9 @@ Implementação modular do jogo da cobrinha (*Snake*) em **C**, desenvolvida e t
 
 ```text
 ├── src/
-│   ├── jogo.h      # Constantes, structs e assinaturas das funções
-│   ├── jogo.c      # Implementação da lógica, desenho do mapa e leitura de teclas
-│   └── main.c      # Loop principal, fluxo do jogo e telas de início/game over
+│   ├── jogo.h      - Constantes, structs e assinaturas das funções
+│   ├── jogo.c      - Implementação da lógica, desenho do mapa e leitura de teclas
+│   └── main.c      - Loop principal, fluxo do jogo e telas de início/game over
 └── README.md
 ```
 
